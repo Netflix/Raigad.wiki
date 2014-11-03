@@ -1,0 +1,12 @@
+h4. Table of Contents
+* [[Home]]
+* [[Backup and Restore|Backups]]
+* [[Automated Index Management|Index-Management]]
+* [[Tribe Nodes|Tribe-Nodes]]
+* [[Properties Reference|Properties]]
+* [[REST API|REST API]]
+* [[Compatibility|Compatibility]]
+* [[Setup|Setup]]
+* [[Contribute|Contribute]]
+* [[FAQ]]
+* [[Help!]]
