@@ -1,4 +1,4 @@
-### h4. Table of Contents
+### Table of Contents
 * [[Home]]
 * [[Backup and Restore|Backups]]
 * [[Automated Index Management|Index-Management]]
