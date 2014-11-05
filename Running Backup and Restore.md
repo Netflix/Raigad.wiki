@@ -1,8 +1,8 @@
-Backup Properties
+##### Backup Configuration Properties
 
 |Property Name|	Default Value|	Explanation|
 | ------------- | ------------- | ------------- |
-|Elasticcar.backup.location|	elasticsearch-us-east-1-backup|	Snapshot repositories will be created under this location. (Mandatory property)|
+|Raigad.backup.location|	elasticsearch-us-east-1-backup|	Snapshot repositories will be created under this location. (Mandatory property)|
 |Raigad.snapshot.enabled|	false|	Use Raigad.backup.hour property to set the timer for particular hour in a day (Runs every day once) (Mandatory property)|
 |Raigad.backup.hour|	11|	take values from 0-23|
 |Raigad.hourly.snapshot.enabled|	false	|Enable it, if more frequent Snapshot backups are needed (use |Raigad.backup.cron.timer.seconds property to set the timer)|
@@ -25,7 +25,7 @@ If "Raigad.backup.include.index.name" = true
 
 ```
 
- Restore Properties 
+##### Restore Configuration Properties 
 
 | Property Name | Default Value | Explanation |
 | ------------- | ------------- | ------------- |
@@ -34,6 +34,6 @@ If "Raigad.backup.include.index.name" = true
 |Raigad.source.repo.region|	us-east-1|	Region of repository |
 |Raigad.restore.repository.name|	testrepo|	Use Raigad.backup.hour property to set the timer for particular hour in a day (Runs every day once)|
 |Raigad.restore.repository.type|	s3|	eg. s3, fs|
-|Raigad.restore.snapshot.name|	""|	Enable it, if more frequent Snapshot backups are needed (use Raigad.backup.cron.timer.seconds property to set the timer)|
+|Raigad.restore.snapshot.name|""|Enable it, if more frequent Snapshot backups are needed (use Raigad.backup.cron.timer.seconds property to set the timer)|
 |Raigad.restore.comma.separated.indices|	_all|	Comma separated indices eg. test-idx-*, -test-idx-3|
 |Raigad.restore.task.initial.start.delay.seconds|	600|	Delay to start Restore task|
