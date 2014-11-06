@@ -101,10 +101,10 @@ create column family locks
 
 ```
 #### Astyanax Configuration
-* We use Astyanax driver to connect to Cassandra
+* We use Netflix Open Source [Astyanax](https://github.com/Netflix/astyanax) driver to connect to Cassandra
 * Astyanax expects Cassandra HostNames information through HostSupplier
 * Currently there are Two implementations provided for HostSupplier based on configuration property _Raigad.eureka.host.supplier.enabled_
-* `Raigad.eureka.host.supplier.enabled = true` , assumes that you are using Netflix Open source - Eureka component to discover your application (In this case, it will be your Cassandra Cluster)
+* `Raigad.eureka.host.supplier.enabled = true` , assumes that you are using Netflix Open Source - [Eureka](https://github.com/Netflix/eureka) component to discover your application (In this case, it will be your Cassandra Cluster)
 * With `Raigad.eureka.host.supplier.enabled = false` , Comma separated hostnames needs to be provided for Astyanax to connect to Cassandra cluster via Raigad.comma.separated.cassandra.hostnames property (One hostname is good enough. Astyanax will take care of connecting to other nodes underneath)  
 
 ## Getting to build
