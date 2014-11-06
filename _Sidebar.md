@@ -1,6 +1,6 @@
 ### Table of Contents
 * [[Home]]
-* [[Backup and Restore|Backups]]
+* [[Backup and Restore|Backup & Restores]]
 * [[Automated Index Management|Index-Management]]
 * [[Tribe Nodes|Tribe-Nodes]]
 * [[Properties Reference|Properties]]
