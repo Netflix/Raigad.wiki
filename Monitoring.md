@@ -1,4 +1,4 @@
-Raigad exposes most of the elasticsearch metrics using Netflix Open-Source project Servo.
+Raigad exposes most of the elasticsearch metrics using Netflix Open-Source project [Servo](https://github.com/Netflix/servo).
 
 Following metrics will be published:
 
