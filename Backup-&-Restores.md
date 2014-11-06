@@ -20,6 +20,19 @@ Backup and Restores by default supports S3 and relies on [elasticsearch-aws-plug
 |Raigad.backup.wait.for.completion|	true|	Sync operation|
 |Raigad.backup.include.index.name|	false|	Include index name in Snapshot backup|
 
+
+
+> If "Raigad.backup.include.index.name" = false <br>
+>   then <br>
+>    set "Raigad.backup.comma.separated.indices" = "_all"
+
+> If "Raigad.backup.include.index.name" = true <br>
+>   then <br>
+>    set "Raigad.backup.comma.separated.indices" = "all" or "index1,index2,index3"
+
+
+
+
 ### Raigad Restore Properties
 
 
