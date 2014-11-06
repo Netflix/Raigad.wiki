@@ -6,6 +6,7 @@
 * [[Properties Reference|Properties]]
 * [[REST API|REST API]]
 * [[Compatibility|Compatibility]]
+* [[Deployment Notes|Deployment]]
 * [[Setup|Setup]]
 * [[Contribute|Contribute]]
 * [[FAQ]]
