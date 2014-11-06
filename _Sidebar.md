@@ -8,6 +8,5 @@
 * [[REST API|REST API]]
 * [[Compatibility|Compatibility]]
 * [[Setup|Setup]]
-* [[Contribute|Contribute]]
 * [[FAQ]]
 * [[Help!]]
