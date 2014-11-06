@@ -1,0 +1,3 @@
+Currently, master branch of Raigad coincides with Elasticsearch `1.3.2` version.
+
+Going forward, we'll maintain different Elasticsearch versions.
