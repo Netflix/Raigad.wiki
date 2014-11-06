@@ -30,6 +30,7 @@ Backup and Restores by default supports S3 and relies on [elasticsearch-aws-plug
 |Raigad.source.repo.region|	us-east-1|	Region of repository |
 |Raigad.restore.repository.name|	testrepo|	Use Raigad.backup.hour property to set the timer for particular hour in a day (Runs every day once)|
 |Raigad.restore.repository.type|	s3|	eg. s3, fs|
-|Raigad.restore.snapshot.name|	""	|Enable it, if more frequent Snapshot backups are needed (use  Raigad.backup.cron.timer.seconds property to set the timer)|
+|Raigad.restore.snapshot.name|	""	|Enable this property, if more frequent Snapshot backups are needed (use  Raigad.backup.cron.timer.seconds property to set the timer)|
 |Raigad.restore.comma.separated.indices|	_all|	Comma separated indices eg. test-idx-*, -test-idx-3|
-|Raigad.restore.task.initial.start.delay.seconds|	600|	Delay to start Restore task|
+|Raigad.restore.enabled|	false|	Enable this property, if Restore is necessary at Startup (Make sure you run Restore only on Single node and then bootstrap other nodes after Restore is finished)|
+|Raigad.restore.task.initial.start.delay.seconds|	600|	Delay to start Restore task at Startup|
