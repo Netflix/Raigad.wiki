@@ -1,5 +1,7 @@
 Welcome to the Raigad wiki!
 
+[[/images/raidad-lg.png]]
+
 ## What is Raigad?
 Raigad is a process/tool that runs alongside Elasticsearch to automate the following:
 - Snapshot Backup and restore
