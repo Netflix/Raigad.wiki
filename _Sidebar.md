@@ -1,7 +1,6 @@
 ### Table of Contents
 * [[Home]]
 * [[Deployment Notes|Deployment]]
-* [[Properties Reference|Properties]]
 * [[Backup and Restore|Backup & Restores]]
 * [[Automated Index Management|Index-Management]]
 * [[Monitoring|Monitoring]]
