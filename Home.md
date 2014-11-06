@@ -1,6 +1,6 @@
 Welcome to the Raigad wiki!
 
-[[/images/raidad-lg.png]]
+[[/images/raidad-lg.png|width=250px|height=250px]]
 
 ## What is Raigad?
 Raigad is a process/tool that runs alongside Elasticsearch to automate the following:
