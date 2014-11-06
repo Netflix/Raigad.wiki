@@ -4,6 +4,7 @@
 * [[Properties Reference|Properties]]
 * [[Backup and Restore|Backup & Restores]]
 * [[Automated Index Management|Index-Management]]
+* [[Monitoring|Monitoring]]
 * [[Tribe Nodes|Tribe-Nodes]]
 * [[REST API|REST API]]
 * [[Compatibility|Compatibility]]
