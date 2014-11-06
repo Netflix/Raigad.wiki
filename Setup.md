@@ -34,6 +34,72 @@ public static class RaigadGuiceModule extends AbstractModule
 1. Raigad.cassandra.keyspace.name = Cassandra Keyspace Name
 1. Raigad.cassandra.thrift.port = Thrift Port for Astyanax 
 
+```java
+
+Sample Implementation:
+---------------------
+
+create keyspace escarbootstrap
+  with placement_strategy = 'NetworkTopologyStrategy'
+  and strategy_options = {eu-west : 3, us-west : 3, us-east : 3, us-west-2 : 3}
+  and durable_writes = true;
+
+use escarbootstrap;
+
+create column family instances
+  with column_type = 'Standard'
+  and comparator = 'UTF8Type'
+  and default_validation_class = 'BytesType'
+  and key_validation_class = 'UTF8Type'
+  and read_repair_chance = 0.0
+  and dclocal_read_repair_chance = 0.0
+  and populate_io_cache_on_flush = false
+  and gc_grace = 864000
+  and min_compaction_threshold = 4
+  and max_compaction_threshold = 32
+  and replicate_on_write = true
+  and compaction_strategy = 'org.apache.cassandra.db.compaction.SizeTieredCompactionStrategy'
+  and caching = 'KEYS_ONLY'
+  and bloom_filter_fp_chance = 0.01
+  and comment = 'ES instance registration'
+  and column_metadata = [
+    {column_name : 'hostname',
+    validation_class : UTF8Type},
+    {column_name : 'ip',
+    validation_class : UTF8Type},
+    {column_name : 'instanceId',
+    validation_class : UTF8Type},
+    {column_name : 'location',
+    validation_class : UTF8Type},
+    {column_name : 'availabilityZone',
+    validation_class : UTF8Type},
+    {column_name : 'asgname',
+    validation_class : UTF8Type},
+    {column_name : 'updatetime',
+    validation_class : TimeUUIDType},
+    {column_name : 'cluster',
+    validation_class : UTF8Type,
+    index_name : 'cluster',
+    index_type : 0}];
+
+create column family locks
+  with column_type = 'Standard'
+  and comparator = 'UTF8Type'
+  and default_validation_class = 'BytesType'
+  and key_validation_class = 'BytesType'
+  and read_repair_chance = 0.0
+  and dclocal_read_repair_chance = 0.0
+  and populate_io_cache_on_flush = false
+  and gc_grace = 864000
+  and min_compaction_threshold = 4
+  and max_compaction_threshold = 32
+  and replicate_on_write = true
+  and compaction_strategy = 'org.apache.cassandra.db.compaction.SizeTieredCompactionStrategy'
+  and caching = 'KEYS_ONLY'
+  and bloom_filter_fp_chance = 0.01
+  and comment = 'ES instance registration';
+
+```
 #### Astyanax Configuration
 * We use Astyanax driver to connect to Cassandra
 * Astyanax expects Cassandra HostNames information through HostSupplier
