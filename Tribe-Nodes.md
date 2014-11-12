@@ -15,6 +15,7 @@ Following properties are needed to setup Tribe Node itself and Source clusters f
 
 |Property|Value|Description|
 |--------|-----|-----------|
+|Raigad.tribe.node.source.cluster.enabled|true|Enable current cluster to be a Source cluster for Tribe Node|
 |Raigad.tribe.comma.separated.tribe.clusters|es_tribe|Cluster name of Tribe Node|
 
 > Tribe Node and involved Source Clusters need to be running on different TCP ports
