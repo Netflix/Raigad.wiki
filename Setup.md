@@ -7,7 +7,11 @@ Overview of steps:
 1. Install Elasticsearch and web container (such as tomcat) on your instances.
 1. Setup aws credentials and Cassandra cluster
 1. Copy `raigad-es-extensions-<version>.jar` into your `$ES_HOME/lib` directory
-1. Add `-javaagent:$ES_HOME/lib/raigad-es-extensions-<version>.jar` to elasticsearch's JVM arguments
+1. Add `-javaagent:$ES_HOME/lib/raigad-es-extensions-<version>.jar` to elasticsearch's JVM arguments<br>
+ `If javaagent does not work for you then you can just add raigad-es-extensions-<version>.jar to elasticsearch   
+   classpath.`<br>
+ ` Elasticsearch reads all the jars from it's lib directory at the bootstrap, so hopefully you don't need to do anything if you copy above jar to lib directory 
+  `
 1. Deploy `Raigad.war` in your container
 
 ## Usage of Cassandra
