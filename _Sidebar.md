@@ -8,4 +8,5 @@
 * [[REST API|REST API]]
 * [[Compatibility|Compatibility]]
 * [[Setup|Setup]]
+* [[Configuration|Configuration-Parameters]]
 * [[Help!]]
