@@ -1,5 +1,8 @@
 ## Overview
-Raigad provides several default implementations (AWS, Configuration, credentials etc). You can use these or choose to create your own.  This document assumes you will be running on AWS. 
+Raigad provides several default implementations (AWS, Configuration, credentials etc). <br>
+
+You can use these or choose to create your own.  This document assumes you will be running on AWS. <br>
+Please read [configuration page](https://github.com/Netflix/Raigad/wiki/Configuration-Properties) before moving ahead.<br><br>
 Overview of steps:
 
 1. Build the code
