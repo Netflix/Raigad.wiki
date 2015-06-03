@@ -40,7 +40,7 @@ Backup and Restores by default supports S3 and relies on [elasticsearch-aws-plug
 |------------------|-----------------|-------------|
 |Raigad.restore.source.cluster.name|	""|	Name of Source cluster of which Snapshot copy should be restored. (Mandatory property)|
 |Raigad.restore.location|	elasticsearch-us-east-1-backup|	Location of repository (Mandatory property)|
-|Raigad.source.repo.region|	us-east-1|	Region of repository  (Mandatory property)|
+|Raigad.restore.source.repo.region|	us-east-1|	Region of repository  (Mandatory property)|
 |Raigad.restore.repository.name|	testrepo|	Use Raigad.backup.hour property to set the timer for particular hour in a day (Runs every day once)|
 |Raigad.restore.repository.type|	s3|	eg. s3, fs|
 |Raigad.restore.snapshot.name|	""	|Enable this property, if more frequent Snapshot backups are needed (use  Raigad.backup.cron.timer.seconds property to set the timer)|
