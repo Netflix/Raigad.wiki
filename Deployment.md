@@ -1,19 +1,19 @@
-#### StandardTuner
+#### Standard Tuner
 
-StandardTuner takes care of making yml updates based on configuration properties. <br>
-You can set your own properties using configuration parameters such as <br>
-`cluster.name`<br>
-`node.name`<br>
-`http.port`<br>
-`path.data`<br>
-`transport.tcp.port` ... etc
+StandardTuner class takes care of making elasticsearch.yml updates based on configuration properties. You can set your own properties using configuration parameters such as
 
-#### Dedicated Deployment based on ASG names
+    cluster.name
+    node.name
+    http.port
+    path.data
+    transport.tcp.port
+    ...
 
-At Netflix, all of our elasticsearch clusters use dedicated master, data, search nodes deployments. (Recommended approach)<br> 
-Dedicated deployment can be enabled with `Raigad.es.asg.based.deployment.enabled` property.
-<br>
-We create ASGs with respective suffixes based on required types as given below.
+#### Dedicated Deployment Based on ASG names
+
+At Netflix, all of our Elasticsearch clusters use dedicated master, data and search nodes deployments (recommended approach). Dedicated deployment can be enabled with `Raigad.es.asg.based.deployment.enabled` property.
+
+We create ASG's with respective suffixes based on required types as given below.
 
 ##### ASG Name has "master"
 
@@ -38,7 +38,4 @@ We create ASGs with respective suffixes based on required types as given below.
 
 ### Security Group Settings
 
-`Raigad.security.group.in.multi.dc.enabled` will update security groups in Multi-region deployments.<br>
-
-Currently only Master Nodes will do the Security Group updates if the cluster is deployed using Dedicated Master-data deployment.
-
+`Raigad.security.group.in.multi.dc.enabled` will update security groups in multi-region deployments. Currently only master nodes will do the Security Group updates if the cluster is deployed using dedicated master-data deployment.
