@@ -46,8 +46,9 @@ of daily, monthly, yearly, respectively.)  For example, given the following sett
 | getAutoCreateIndexInitialStartDelaySeconds  | 300  | Initial delay to start Index Management task when Server boots up  |
 | getAutoCreateIndexPeriodicScheduledHour  | 22  | Index Management task will start every day at 22:00  |
 
-***
 
+
+These are the settings that affect index retention:
 
 
 ```java 
@@ -56,6 +57,43 @@ Retention Type   = daily       (Values = daily/monthly/yearly)
 Retention period = 3           (Retention period in days/months/years)
 Pre Create       = true        (If set to true, it will create indices for today and future days based on retention period)
 ```
+Suppose today's date were 2014-10-29 and the following indices exist in your ES cluster
+
+* Index Name = test_index20141023
+* Index Name = test_index20141024
+* Index Name = test_index20141025
+* Index Name = test_index20141026
+* Index Name = test_index20141027
+* Index Name = test_index20141028
+* Index Name = test_index20141029
+
+Then the following Indices will be deleted upon running the indexmanager:
+
+* Index Name = test_index20141023
+* Index Name = test_index20141024
+* Index Name = test_index20141025
+* Index Name = test_index20141026
+
+And three days worth of indices would be retained, namely:
+
+* Index Name = test_index20141027
+* Index Name = test_index20141028
+* Index Name = test_index20141029
+
+
+Now if you only had the last two days worth of indices, that is:
+
+* Index Name = test_index20141028
+* Index Name = test_index20141029
+
+Then no indices would be deleted after the index manager ran. That is because you don't yet have 3 days worth of indices.
+
+
+
+
+
+
+
 >>>
 
 
