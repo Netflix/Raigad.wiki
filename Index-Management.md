@@ -35,6 +35,8 @@ In order to run Index Management following three requirements must meet:
 
 ***
 
+A retention period of 'n' means keep the last 'n' days/months/years worth of indices (for retentionPeriods
+of daily, monthly, yearly, respectively.)  For example, given the following settings:
 
 | Property  | Default | Description |
 | ------------- | ------------- | ------------- |
@@ -46,9 +48,7 @@ In order to run Index Management following three requirements must meet:
 
 ***
 
-eg.
 
-`IndexMetadata = [{ "indexName": "test_index", "retentionType": "daily", "retentionPeriod": 3, "preCreate": true }]`
 
 ```java 
 Index Name       = test_index  (Name of an Index)
@@ -56,6 +56,8 @@ Retention Type   = daily       (Values = daily/monthly/yearly)
 Retention period = 3           (Retention period in days/months/years)
 Pre Create       = true        (If set to true, it will create indices for today and future days based on retention period)
 ```
+>>>
+
 
 If today's date is 2014-10-29 and if following indices exist in your ES cluster  
 
