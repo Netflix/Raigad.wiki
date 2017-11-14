@@ -93,29 +93,6 @@ Then no indices would be deleted after the index manager ran. That is because yo
 
 
 
-
->>>
-
-
-If today's date is 2014-10-29 and if following indices exist in your ES cluster  
-
-*   Index Name = test_index20141024
-*   Index Name = test_index20141025
-*   Index Name = test_index20141026
-*   Index Name = test_index20141027
-*   Index Name = test_index20141028
- 
-***
-      
-Index retention will get rid of (Retention Period in Days - 1) indices for past days
-
-Following Indices will be deleted : 
-
-* Index Name = test_index20141024
-* Index Name = test_index20141025
-* Index Name = test_index20141026
-
-
 ***
 
  If Pre-Create is Enabled in Index Metadata property, 
