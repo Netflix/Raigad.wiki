@@ -1,21 +1,16 @@
 ## Overview
-Raigad provides several default implementations (AWS, Configuration, credentials etc). <br>
+Raigad provides several default implementations (AWS, Configuration, credentials etc).
 
-You can use these or choose to create your own.  This document assumes you will be running on AWS. <br>
-Please read [configuration page](https://github.com/Netflix/Raigad/wiki/Configuration-Properties) before moving ahead.<br><br>
-Overview of steps:
+You can use these or choose to create your own. This document assumes you will be running on AWS. Please read [configuration page](https://github.com/Netflix/Raigad/wiki/Configuration-Properties) before moving ahead.
 
-1. Build the code
-1. Set up your auto-scale group (ASG) and spin up instances
-1. Install Elasticsearch and web container (such as tomcat) on your instances.
-1. Setup aws credentials and Cassandra cluster
-1. Copy `raigad-es-extensions-<version>.jar` into your `$ES_HOME/lib` directory
-1. Add `-javaagent:$ES_HOME/lib/raigad-es-extensions-<version>.jar` to elasticsearch's JVM arguments<br>
- `If javaagent does not work for you then you can just add raigad-es-extensions-<version>.jar to elasticsearch   
-   classpath.`<br>
- ` Elasticsearch reads all the jars from it's lib directory at the bootstrap, so hopefully you don't need to do anything if you copy above jar to lib directory 
-  `
-1. Deploy `Raigad.war` in your container
+## Steps
+
+1. Build the code.
+2. Set up your auto-scale group (ASG) and spin up instances.
+3. Install Elasticsearch and application container (such as Tomcat) on your instances.
+4. Setup AWS credentials and Cassandra cluster.
+5. Install `raigad-discovery-plugin` ES plugin.
+6. Deploy `Raigad.war`.
 
 ## Usage of Cassandra
 
