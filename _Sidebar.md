@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Deployment Notes|Deployment]]
 * [[Backup and Restore|Backup & Restores]]
-* [[Automated Index Management|Index-Management]]
+* [[Automated Index Management|Automated-Index-Management]]
 * [[Monitoring|Monitoring]]
 * [[Tribe Nodes|Tribe-Nodes]]
 * [[REST API|REST API]]
